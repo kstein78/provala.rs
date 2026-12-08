@@ -2,7 +2,6 @@
 title: 'Bački dvor u studenom: radno vrijeme i ogromne porcije'
 date: '2026-11-10T21:00:00+01:00'
 feed: site
-top: true
 author: kosta
 cover: backi-dvor-entrance
 lead: 'Restoran „Bački dvor” na Provali radi i izvan sezone: radnim danom od 10, vikendom od 8 do 22 h. Dodali smo stranicu s fotografijama Konstantina Steina.'
